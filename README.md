@@ -3,7 +3,7 @@
 ### 📊 Data Scientist Student | Machine Learning Enthusiast 
 
 Passionate about transforming raw data into strategic insights and building smart, data-driven models. 
-Currently, I am focusing on advancing my skills in business intelligencce, programming, machine learning and advanced data analysis.
+Currently, I am focusing on advancing my skills in business intelligence, programming, machine learning and advanced data analysis.
 
 Graduating in spring 2028, seeking internship from november 2027 in Malmö/Öresunds-Region.
 
