@@ -21,7 +21,7 @@ Graduating in spring 2028, seeking internship from november 2027 in Malmö/Öres
 
 **📈 Visualization & BI:**
 - Tableau / Power BI
-- Matplotlib / GGplot
+- Matplotlib / Seaborn / GGplot
 
 **⚙️ Tools & Infrastructure:**
 - Git & GitHub
