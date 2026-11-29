@@ -32,6 +32,7 @@ Graduating in spring 2028, seeking internship from november 2027 in Malmö/Öres
 - PyCharm
 - RStudio
 - SQL Server Management Studio (SSMS)
+- pgAdmin 4
 
 ---
 <!--
