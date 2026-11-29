@@ -7,29 +7,31 @@ Currently, I am focusing on advancing my skills in business intelligence, progra
 
 Graduating in spring 2028, seeking internship from november 2027 in Malmö/Öresunds-Region.
 
-🔭 **Current Focus:** Deepening my foundation in Data Science through Python programming and mathematical statistics.
+🔭 **Current Focus:** Expanding my Data Science skill set through Python programming, mathematical statistics with current focus on databases and SQL.
 
 
 ---
 
 ### 🛠️ My Tech Stack & Tools
 
-**🧠 Data Science & ML:**
+**🧠 Data Science & Machine Learning:**
 - Python (Pandas, NumPy, Scikit-Learn)
 - R
-- SQL (PostgreSQL, MySql)
 
-**📈 Visualization & BI:**
-- Tableau / Power BI
-- Matplotlib / Seaborn / GGplot
+**🗄️ Databases & SQL:**
+- SQL (PostgreSQL, Microsoft SQL Server / T-SQL)
 
-**⚙️ Tools & Infrastructure:**
+**📈 Data Visualization & BI:**
+- Power BI
+- Seaborn / Matplotlib / ggplot2
+
+**⚙️ Development Tools & Environment:**
 - Git & GitHub
-- Jupyter Notebooks and Jupyter Lab
-- Visual studio code
-- Pycharm
+- Jupyter Notebook / JupyterLab
+- Visual Studio Code
+- PyCharm
 - RStudio
-- PostgreSQL
+- SQL Server Management Studio (SSMS)
 
 ---
 <!--
