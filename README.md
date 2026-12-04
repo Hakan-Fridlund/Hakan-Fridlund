@@ -23,10 +23,17 @@ Graduating in spring 2028, seeking internship from november 2027 in Malmö/Öres
 
 **📈 Data Visualization & BI:**
 - Power BI
-- Seaborn / Matplotlib / ggplot2
+- Seaborn / Matplotlib / Plotly / ggplot2
 
-**⚙️ Development Tools & Environment:**
+**🌐 APIs & Data Integration:**
+- REST APIs
+- API data retrieval and processing
+- JSON
+
+**⚙️ Automation & Development:**
 - Git & GitHub
+- GitHub Actions (CI/CD, scheduled workflows)
+- Python scripting and task automation
 - Jupyter Notebook / JupyterLab
 - Visual Studio Code
 - PyCharm
