@@ -26,8 +26,7 @@ Graduating in spring 2028, seeking internship from november 2027 in Malmö/Öres
 - Seaborn / Matplotlib / Plotly / ggplot2
 
 **🌐 APIs & Data Integration:**
-- REST APIs
-- API data retrieval and processing
+- REST API integration and data processing
 - JSON
 
 **⚙️ Automation & Development:**
