@@ -7,7 +7,7 @@ Currently, I am focusing on advancing my skills in business intelligence, progra
 
 Graduating in spring 2028, seeking internship from november 2027 in Malmö/Öresunds-Region.
 
-🔭 **Current Focus:** Expanding my Data Science skill set through Python programming, mathematical statistics with current focus on databases and SQL.
+🔭 **Current Focus:** Expanding my Data Science skill set through Python programming, mathematical statistics with current focus on exploring dashboard tools as Plotly Dash, Streamlit and Power BI.
 
 
 ---
@@ -22,8 +22,8 @@ Graduating in spring 2028, seeking internship from november 2027 in Malmö/Öres
 - SQL (PostgreSQL, Microsoft SQL Server / T-SQL)
 
 **📈 Data Visualization & BI:**
-- Power BI
-- Seaborn / Matplotlib / Plotly / ggplot2
+- Power BI / Tableau / Plotly Dash / Streamlit
+- Seaborn / Matplotlib / Plotly / ggplot2 / ECharts
 
 **🌐 APIs & Data Integration:**
 - REST API integration and data processing
