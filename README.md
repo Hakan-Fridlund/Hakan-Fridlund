@@ -22,8 +22,8 @@ Graduating in spring 2028, seeking internship from november 2027 in Malmö/Öres
 - SQL (PostgreSQL, Microsoft SQL Server / T-SQL)
 
 **📈 Data Visualization & BI:**
-- Power BI / Tableau / Plotly Dash / Streamlit
-- Seaborn / Matplotlib / Plotly / ggplot2 / ECharts
+- Power BI / Tableau / Streamlit
+- Seaborn / Matplotlib / Plotly / ggplot2
 
 **🌐 APIs & Data Integration:**
 - REST API integration and data processing
